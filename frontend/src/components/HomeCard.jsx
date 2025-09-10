@@ -25,7 +25,7 @@ const HomeCard = () => {
         setAudioUrl(null);
 
         try {
-            const res = await fetch("http://localhost:8080/api/tts", {
+            const res = await fetch("https://text-to-speech-api-n6tw.onrender.com/api/tts", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ text: formData.message }),
