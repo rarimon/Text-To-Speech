@@ -83,7 +83,7 @@ const HomeCard = () => {
 
     // Fetch voices from backend
     useEffect(() => {
-        fetch("http://localhost:8080/api/voices")
+        fetch("https://text-to-speech-api-n6tw.onrender.com/api/voices")
             .then((res) => res.json())
             .then((data) => {
                 setVoices(data);
@@ -118,7 +118,7 @@ const HomeCard = () => {
                 ssmlGender: voiceObj.ssmlGender
             };
 
-            const res = await fetch("http://localhost:8080/api/tts", {
+            const res = await fetch("https://text-to-speech-api-n6tw.onrender.com/api/tts", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(postData),
